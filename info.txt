@@ -1,0 +1,87 @@
+Full Name: Praprara Owodeha-Ashaka
+Professional Title: Electronics Engineer
+IMAGES
+HomeI am an Electrical & Electronics Engineer from Ashesi University with interests in embedded systems, IoT, automation, and intelligent hardware design. I enjoy building practical engineering solutions that combine electronics, programming, and system integration to solve real-world problems.AboutI am a recent Electrical & Electronics Engineering graduate from Ashesi University with a strong passion for embedded systems, IoT and industrial automation. My experience spans instrumentation, STM32-based systems, sensor integration, battery diagnostics, and hardware-software communication, with a focus on building practical engineering solutions that create measurable impact.
+I have worked on projects ranging from custom battery impedance measurement systems to PLC-driven process automation integrated with 3D factory simulations, strengthening my ability to bridge electronics, programming, and system-level design. My interests also extend into PCB design, semiconductor systems, and emerging engineering technologies.
+Beyond technical development, I have actively contributed to leadership and community initiatives through organizations such as the Ashesi ARM-Y Club and the Berekuso Ashesi Leo Club, where I have held executive and project leadership roles. I also bring an entrepreneurial mindset, having launched and managed business platforms that apply engineering problem-solving to real-world challenges.
+Education
+Ashesi University
+Bachelor of Science (BSc) in Electrical & Electronics EngineeringGraduated — May 2026Work Experience
+MACHINE AUTOMATION & MAINTENANCE LIMITED – Winneba, GhanaJune 2025 – August 2025
+Industrial Automation Intern                    
+Built a real-time PLC based load cost metering system, complete with schematic documentation with draw.io
+Designed Schematic, 2D and 3D panel layouts for a 30KVAR capacitor bank, for commercial manufacture, with EPLAN electric p8 and pro panel
+GAO RFID. – Ontario, Canada (Remote)      October 2023 – January 2024
+Technical Support Intern                    
+Sourced 20 B2B electronic devices weekly from OEMs 
+Wrote and compiled product overview, features description and technical specifications for each product
+Assisted fellow interns with the correct identification of required products
+Zitronix Engineering Ltd.– Warri, Delta State, Nigeria   August 2022 – August 2023 
+Engineering Trainee                    
+I acted as a journeyman for 3 building wiring and solar installation projects. 
+Assisted in the manufacture of step-up transformers to be used in solar inverters 
+Assembled electrical or electronic systems and support structures and installed components,
+units, subassemblies, wiring, and assembly casings.
+Globalshala– Saint Louis, USA (Remote)                                                         May 2022 – June 2022            Data Visualization Intern
+Suggested poor-performing Facebook ad campaigns for termination, with visualizations to support claims. 
+Made a virtual presentation of the gathered insights to the finance team for implementation.
+Found a way to Increase by 16 times the number of participants in the SuperHero U program,
+at no increased cost. 
+Projects 
+PROJECTS AND RESEARCH     
+                          
+CONTROL SYSTEMS: VEHICLE CRUISE CONTROL                          
+Replicated the mathematical and state space models in an academic paper using MATLAB and SIMULINK to perform sensitivity analysis and observe the effect of parameters such as aerodynamic drag coefficient, vehicle mass, and wind gust speed. 
+Built and implemented a PID control of a simplified model of the system using a DC motor with varying load on the shaft representing varying load grade
+ELECTRICAL MACHINES: CONVEYOR BELT SORTING SYSTEM DESIGN                     
+Created a visual simulation using MATLAB to analyze the behaviour of a conveyor belt system when the parameters are varied such as individual belt speed, maximum motor torque and frictional coefficient of the belt material.
+Modelled 4 types of DC motors with Simulink blocks and Simscape
+Portable Battery Impedance Measurement Device (Capstone Project)
+Description: Designed and validated a custom diagnostic device for state-of-health estimation in lithium-ion and lead-acid batteries. Utilized MOSFET electronic load modulation for Electrochemical Impedance Spectroscopy (EIS) and validated accuracy by analyzing Nyquist plots alongside a spectrum analyzer.
+JAPACs LMS (Lending Management System) : https://remix-japacs-private-loan-management-439379051321.europe-west2.run.app/
+Description: Built a private web application to manage trust-based lending. Engineered the backend workflows for loan lifecycles, interest calculations, user invitations, and custom scoring logic.
+Leadership ExperienceMembership Chairperson — Berekuso Ashesi Leo Club
+Led member engagement and communication initiatives 
+Coordinated onboarding and induction activities 
+Supported planning and execution of club events
+Vice President + PRO — Ashesi ARM-Y Club
+Organized engineering club meetings and outreach activities 
+Led engineering project planning initiatives 
+Coordinated semester engineering programs and collaborations
+PRO — Ashesi International Students Association
+Made Instagram media posts about International Student Achievements
+Created awareness about country Independence days
+Created Awareness about International Student activities
+Organised Safe Campus Campaign for Inclusivity among students
+Skills 
+Technical Skills
+Embedded Systems Development 
+STM32 Microcontroller Programming 
+IoT Systems Design 
+MATLAB 
+SIMULINK
+Instrumentation & Control 
+PCB Design 
+Hardware-Software Integration 
+Industrial Automation Concepts 
+PLC Fundamentals 
+Electrical System Design 
+Soft Skills
+Leadership 
+Project Management 
+Team Collaboration 
+Technical Communication 
+Problem Solving 
+Event Coordination 
+Strategic Planning
+Entrepreneurship Founder/CEO, Prizzys Midweek Pizza: Struck a partnership with Cheezy pizza to deliver to Ashesi students every Wednesday
+Oversee daily operations, marketing copy, and technical automation (email and whatsapp) for a pizza delivery service.PRIZZYS INSTAGRAM: https://www.instagram.com/prizzys_pizza/
+IMG 1: Prizzys Midweek Pizza logo
+IMG: students enjoying prizzys_1IMG: students enjoying prizzys_2
+Contact Information
+Available
+ Email address: ozomepra@gmail.com
+ LinkedIn profile: https://www.linkedin.com/in/praprara-owodeha-ashaka/
+ GitHub profile: https://github.com/oapraprara
+Twitter: https://x.com/SZomep 
+ Phone number: +23490249762028, +233556065538 

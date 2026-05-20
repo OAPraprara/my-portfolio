@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praprara Owodeha-Ashaka | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Marked.js for parsing Markdown -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo" onclick="navTo('home')">Praprara.</div>
+        <nav>
+            <ul id="nav-links">
+                <li><a onclick="navTo('home')" class="active">Home</a></li>
+                <li><a onclick="navTo('about')">About</a></li>
+                <li><a onclick="navTo('experience')">Experience</a></li>
+                <li><a onclick="navTo('projects')">Projects</a></li>
+                <li><a onclick="navTo('skills')">Skills</a></li>
+                <li><a onclick="navTo('blog')">Blog</a></li>
+                <li><a onclick="navTo('contact')">Contact</a></li>
+                <li><button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="active">
+            <div class="hero-content">
+                <img id="hero-img" src="" alt="Profile Picture" class="hero-img" onerror="this.style.display='none'">
+                <h1 id="hero-name">Loading...</h1>
+                <p class="hero-subtitle" id="hero-title"></p>
+                <p class="hero-description" id="hero-desc"></p>
+                <button class="btn btn-primary" onclick="navTo('about')">More About Me</button>
+                <div class="social-links" id="hero-socials"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text" id="about-text"></div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2 class="section-title">Experience & Leadership</h2>
+            <h3 style="margin-bottom: 1rem; color: var(--primary-color);">Work Experience</h3>
+            <div class="grid-container" id="experience-grid"></div>
+            
+            <h3 style="margin-top: 3rem; margin-bottom: 1rem; color: var(--primary-color);">Leadership & Community</h3>
+            <div class="grid-container" id="leadership-grid"></div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="grid-container" id="projects-grid"></div>
+            
+            <h3 style="margin-top: 3rem; margin-bottom: 1rem; color: var(--primary-color);">Entrepreneurship</h3>
+            <div class="grid-container" id="entrepreneurship-grid"></div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-category">
+                <h3 style="margin-bottom: 1rem; color: var(--primary-color);">Technical Skills</h3>
+                <div class="skills-container" id="tech-skills"></div>
+            </div>
+            <div class="skills-category">
+                <h3 style="margin-bottom: 1rem; color: var(--primary-color);">Soft Skills</h3>
+                <div class="skills-container" id="soft-skills"></div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog">
+            <h2 class="section-title">Blog</h2>
+            <p style="margin-bottom: 2rem;">Read my latest technical articles and thoughts.</p>
+            <div class="grid-container" id="blog-grid"></div>
+        </section>
+
+        <!-- Article View Section -->
+        <section id="article-view">
+            <button class="btn" onclick="navTo('blog')" style="margin-bottom: 2rem; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--text-color);">&larr; Back to Blog</button>
+            <div id="article-content" class="markdown-body"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="card" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">I'm currently available for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <div id="contact-info" style="margin-bottom: 2rem;"></div>
+                <a id="email-btn" href="#" class="btn btn-primary">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
