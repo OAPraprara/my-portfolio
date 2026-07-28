@@ -1,5 +1,5 @@
 // Navigation Logic
-function navTo(sectionId) {
+function navTo(sectionId, pushState = true) {
     document.querySelectorAll('#nav-links a').forEach(link => {
         link.classList.remove('active');
         if(link.getAttribute('onclick') && link.getAttribute('onclick').includes(sectionId)) {
@@ -11,8 +11,17 @@ function navTo(sectionId) {
         section.classList.remove('active');
     });
 
-    document.getElementById(sectionId).classList.add('active');
+    const targetSection = document.getElementById(sectionId);
+    if (targetSection) {
+        targetSection.classList.add('active');
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    if (pushState) {
+        let path = '/' + sectionId;
+        if (sectionId === 'home') path = '/';
+        history.pushState({ section: sectionId }, '', path);
+    }
 }
 
 // Theme Toggle Logic
@@ -102,9 +111,11 @@ document.addEventListener('DOMContentLoaded', () => {
         <p><strong>Phone:</strong> ${portfolioData.contact.phone}</p>
     `;
     document.getElementById('email-btn').href = `mailto:${portfolioData.contact.email}`;
+
+    handleInitialRoute();
 });
 
-async function loadArticle(filePath) {
+async function loadArticle(filePath, pushState = true) {
     try {
         const response = await fetch(filePath);
         if (!response.ok) throw new Error("Could not load article");
@@ -112,10 +123,51 @@ async function loadArticle(filePath) {
         
         document.getElementById('article-content').innerHTML = marked.parse(markdown);
         
-        navTo('article-view');
+        navTo('article-view', false);
+        
+        if (pushState) {
+            const article = portfolioData.blog.find(b => b.file === filePath);
+            if (article) {
+                history.pushState({ section: 'article-view', file: filePath }, '', '/blog/' + article.id);
+            }
+        }
     } catch (error) {
         console.error(error);
         document.getElementById('article-content').innerHTML = `<h2>Error</h2><p>Sorry, this article could not be loaded. Are you running this on a local server?</p>`;
-        navTo('article-view');
+        navTo('article-view', false);
     }
 }
+
+function handleInitialRoute() {
+    const path = window.location.pathname;
+    
+    if (path.startsWith('/blog/') && path.length > 6) {
+        const articleId = path.split('/')[2];
+        const article = portfolioData.blog.find(b => b.id === articleId);
+        if (article) {
+            loadArticle(article.file, false);
+            return;
+        }
+    }
+    
+    const validSections = ['home', 'about', 'experience', 'projects', 'skills', 'blog', 'contact'];
+    const section = path.substring(1); 
+    
+    if (validSections.includes(section)) {
+        navTo(section, false);
+    } else {
+        navTo('home', false);
+    }
+}
+
+window.addEventListener('popstate', (e) => {
+    if (e.state) {
+        if (e.state.section === 'article-view') {
+            loadArticle(e.state.file, false);
+        } else {
+            navTo(e.state.section, false);
+        }
+    } else {
+        handleInitialRoute();
+    }
+});
