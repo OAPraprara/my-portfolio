@@ -24,16 +24,7 @@ function navTo(sectionId, pushState = true) {
     }
 }
 
-// Theme Toggle Logic
-const themeBtn = document.getElementById('theme-btn');
-const htmlEl = document.documentElement;
-
-themeBtn.addEventListener('click', () => {
-    const currentTheme = htmlEl.getAttribute('data-theme');
-    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-    htmlEl.setAttribute('data-theme', newTheme);
-    themeBtn.textContent = newTheme === 'dark' ? '🌙' : '☀️';
-});
+// Theme logic removed - full dark mode committed
 
 // Populate Data
 document.addEventListener('DOMContentLoaded', () => {
