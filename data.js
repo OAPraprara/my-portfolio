@@ -148,6 +148,13 @@ const portfolioData = {
       date: "May 20, 2026",
       summary: "An introduction to my new technical blog where I will share my insights on embedded systems, IoT, and more.",
       file: "blog/hello-world.md"
+    },
+    {
+      id: "nigerian-electronics-manufacturing-companies",
+      title: "100 Companies in Nigeria involved in local Electronics Manufacture",
+      date: "July 28, 2026",
+      summary: "A comprehensive list of 100 companies leading local electronics manufacturing in Nigeria—ranging from custom power electronics and IoT devices to drones, EVs, and semiconductor packaging.",
+      file: "blog/companies_in_nigeria_electronics_manufacture.md"
     }
   ]
 };
