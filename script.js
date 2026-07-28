@@ -104,6 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('email-btn').href = `mailto:${portfolioData.contact.email}`;
 
     handleInitialRoute();
+    initOscilloscope();
 });
 
 async function loadArticle(filePath, pushState = true) {
@@ -162,3 +163,64 @@ window.addEventListener('popstate', (e) => {
         handleInitialRoute();
     }
 });
+
+function initOscilloscope() {
+    const canvas = document.getElementById('hero-canvas');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    
+    let width, height;
+    function resize() {
+        const homeSection = document.getElementById('home');
+        if (homeSection) {
+            width = canvas.width = homeSection.clientWidth;
+            height = canvas.height = homeSection.clientHeight;
+        }
+    }
+    
+    window.addEventListener('resize', resize);
+    resize();
+    
+    let time = 0;
+    
+    function draw() {
+        ctx.clearRect(0, 0, width, height);
+        
+        // Draw grid lines
+        ctx.strokeStyle = '#303036';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        for(let i=0; i<height; i+=32) { ctx.moveTo(0, i); ctx.lineTo(width, i); }
+        for(let i=0; i<width; i+=32) { ctx.moveTo(i, 0); ctx.lineTo(i, height); }
+        ctx.stroke();
+
+        // Draw sine wave
+        ctx.strokeStyle = '#00F0FF';
+        ctx.lineWidth = 2;
+        ctx.shadowBlur = 8;
+        ctx.shadowColor = '#00F0FF';
+        ctx.beginPath();
+        
+        const frequency = 0.015;
+        const amplitude = height / 4;
+        
+        for (let i = 0; i < width; i++) {
+            const y = height / 2 + Math.sin(i * frequency + time) * amplitude;
+            if (i === 0) {
+                ctx.moveTo(i, y);
+            } else {
+                ctx.lineTo(i, y);
+            }
+        }
+        ctx.stroke();
+        
+        // Reset shadow for next frame
+        ctx.shadowBlur = 0;
+        
+        time += 0.03;
+        requestAnimationFrame(draw);
+    }
+    
+    draw();
+}
+
